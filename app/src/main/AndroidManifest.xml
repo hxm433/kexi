@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!--
+        课表只读接口按签名保护：normal 权限等于「任何 App 声明一下就能读整张课表」，
+        课表里有学号、教师、教室，不能公开。同签名的构建（自己的手表/桌面端）仍可接入。
+    -->
+    <permission
+        android:name="com.kexi.timetable.permission.READ_SCHEDULE"
+        android:protectionLevel="signature" />
+    <!--
+        内部广播权限：只用于给 exported receiver 加一道「同签名才能投递」的闸。
+        系统投递 BOOT_COMPLETED 不受此限制，用户功能不受影响。
+    -->
+    <permission
+        android:name="com.kexi.timetable.permission.INTERNAL_BROADCAST"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="com.kexi.timetable.permission.INTERNAL_BROADCAST" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 课程提醒是卡点场景，需要精确闹钟（Android 12+ 用户需在设置里授权） -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <!--
+        常驻后台（用户可选开启）。
+        FOREGROUND_SERVICE 是启动前台服务的基础权限；
+        FOREGROUND_SERVICE_SPECIAL_USE 是 Android 14 起对该服务类型的专项声明 ——
+        课表提醒不属于 mediaPlayback/location/dataSync 任何既有分类，
+        官方为这类场景提供 specialUse，用途说明写在 service 的 property 里。
+    -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+
+    <!-- 网页导入已移除：应用内不再加载任意网页，因此保持系统默认（禁明文 HTTP） -->
+    <application
+        android:name=".KexiApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Kexi">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.Kexi">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- 别的 App「分享 → 课隙」：文本走解析器链，图片走 OCR -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+        </activity>
+
+
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <provider
+            android:name=".provider.ScheduleContentProvider"
+            android:authorities="com.kexi.timetable.provider"
+            android:exported="true"
+            android:readPermission="com.kexi.timetable.permission.READ_SCHEDULE" />
+
+
+        <receiver
+            android:name=".reminder.ReminderReceiver"
+            android:exported="false" />
+
+        <!--
+            常驻前台服务：用户主动开启后才启动（默认关闭）。
+            specialUse 必须配 PROPERTY_SPECIAL_USE_FGS_SUBTYPE 说明用途，
+            否则 Google Play 审核会以「未说明用途」驳回。
+        -->
+        <service
+            android:name=".reminder.KeepAliveService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="保持课表应用常驻，确保课前提醒在国产 ROM 的后台冻结策略下仍能按时送达" />
+        </service>
+
+        <receiver
+            android:name=".reminder.BootReceiver"
+            android:exported="true"
+            android:permission="com.kexi.timetable.permission.INTERNAL_BROADCAST">
+            <!--
+                BOOT_COMPLETED 是 protected broadcast，第三方本来就发不出。
+                但 lint 的 ExportedReceiver 只看「有没有声明 permission」，
+                而 RECEIVE_BOOT_COMPLETED 是 normal 级、谁都能声明 —— 拿它当保护无效。
+                这里用自定义的 signature 级权限：只有与本应用同签名的包才可能投递，
+                系统本身不受签名限制，BOOT_COMPLETED 仍能正常到达。
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

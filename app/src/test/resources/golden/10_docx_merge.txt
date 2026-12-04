@@ -1,0 +1,9 @@
+# source=- drafts=8 green=8 yellow=0 red=0 warnings=0
+高等数学|张伟|教三201|day=1|sec=1-2|weeks=1,2,3,4,5,6|GREEN|selected=false|issues=
+高等数学|李娜|教三305|day=1|sec=1-2|weeks=7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+线性代数|周敏|教二105|day=1|sec=5-6|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+数据结构|陈立|信息楼401|day=2|sec=3-4|weeks=1,2,3,4,5,6,7,8|GREEN|selected=false|issues=
+大学物理|钱明|物理楼102|day=3|sec=1-2|weeks=1,3,5,7,9,11,13,15|GREEN|selected=false|issues=
+形势与政策|王强|文科楼101|day=3|sec=5-6|weeks=1,2,3,4,5,6,7|GREEN|selected=false|issues=
+数据结构|陈立|机房B12|day=4|sec=3-4|weeks=9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+体育|李强|体育馆|day=5|sec=5-6|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=

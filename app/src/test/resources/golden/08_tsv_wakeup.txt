@@ -1,0 +1,4 @@
+# source=- drafts=3 green=3 yellow=0 red=0 warnings=0
+编译原理|许峰|信息楼401|day=2|sec=3-4|weeks=1,2,3,4,5,6,7,8,9|GREEN|selected=false|issues=
+软件工程|许峰|信息楼401|day=2|sec=3-4|weeks=10,11,12,13,14,15,16|GREEN|selected=false|issues=
+软件工程|许峰|信息楼402|day=4|sec=5-6|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=

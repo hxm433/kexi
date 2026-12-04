@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        windowSplashScreen* 是 API 31 才有的属性，必须放在 v31 目录：
+        写进 values/themes.xml 会让 API 26 的 aapt2 直接报属性不存在。
+        本轮不切 Manifest 的主题（避免系统 Splash 与 App 内 Splash 双闪），
+        这里保留完整定义，供后续在 Manifest 上启用。
+    -->
+    <style name="Theme.Kexi.Splash" parent="Theme.Kexi">
+        <item name="android:windowSplashScreenBackground">#2A1F45</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#123B33</item>
+        <item name="android:windowSplashScreenAnimationDuration">400</item>
+    </style>
+
+</resources>

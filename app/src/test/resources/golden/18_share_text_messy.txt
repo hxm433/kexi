@@ -1,0 +1,5 @@
+# source=- drafts=2 green=2 yellow=0 red=0 warnings=2
+# warn 2|字段数不足（2/7），已跳过
+# warn 4|星期/节次无法解析，已跳过
+高等数学|张伟|教三201|day=1|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+大学物理|钱明|物理楼102|day=3|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=

@@ -1,0 +1,6 @@
+# source=- drafts=5 green=5 yellow=0 red=0 warnings=0
+高等数学（AII）|童怀水|教三201|day=1|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+大学英语(II)|李茹|外语楼B203|day=2|sec=3-4|weeks=4,5,6,7,8,9,10,11,12,13,14,15|GREEN|selected=false|issues=
+热学|王兴豪|1-108|day=3|sec=7-8|weeks=2,3,4,5,6,7,8,9,10,11|GREEN|selected=false|issues=
+大学体育（Ⅱ）|颉梦宁||day=4|sec=3-4|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15|GREEN|selected=false|issues=
+形势与政策（II）|徐越男|1-216|day=5|sec=3-4|weeks=12,13,14|GREEN|selected=false|issues=

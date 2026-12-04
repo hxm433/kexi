@@ -1,0 +1,4 @@
+# source=- drafts=3 green=3 yellow=0 red=0 warnings=0
+高等数学|童怀水|2-217|day=1|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+大学物理|王兴豪|1-211|day=1|sec=3-4|weeks=2,3,4,5,6,7,8,9,10,11|GREEN|selected=false|issues=
+中国近现代史纲要|张正|1-216|day=1|sec=5-6|weeks=1,2,3,4,5,6,7,8,9,10|GREEN|selected=false|issues=

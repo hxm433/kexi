@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  只打进 debug 包：批量跑样本的调试入口。
+
+  之前它在 main 源集里且 exported=true，release 包照样带着 ——
+  任何 App 广播一下 action=reset 就能把用户课表清空。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 只给调试包开明文 HTTP：本地起 http 服务喂教务页面样本，release 不开 -->
+    <application>
+        <receiver
+            android:name=".debug.DebugImportReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.kexi.timetable.DEBUG_IMPORT" />
+                <!-- 调试用的崩溃触发，验证崩溃日志链路 -->
+                <action android:name="com.kexi.timetable.DEBUG_CRASH" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

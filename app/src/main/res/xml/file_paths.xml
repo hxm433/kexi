@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 课表长图导出到 cache/share，通过 FileProvider 分享出去 -->
+    <cache-path name="share" path="share/" />
+</paths>

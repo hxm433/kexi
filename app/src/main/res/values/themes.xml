@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Kexi" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/kexi_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <!--
+            windowLayoutInDisplayCutoutMode 是 API 27 才有的属性。
+            minSdk 是 26，所以这条放到 values-v27/themes.xml 里，
+            与本文件同名的 style 会在 v27+ 覆盖过来（Android 资源合并规则）。
+            直接写在这里的话，API 26 设备解析主题时找不到该属性。
+        -->
+    </style>
+
+    <!--
+        API 26–30 的启动主题：系统没有 splash API，只能靠 windowBackground 提前铺底色。
+        API 31+ 的同名 style 在 values-v31/themes.xml 覆盖为 windowSplashScreen* 版本。
+    -->
+    <style name="Theme.Kexi.Splash" parent="Theme.Kexi">
+        <item name="android:windowBackground">@drawable/splash_bg</item>
+    </style>
+
+</resources>

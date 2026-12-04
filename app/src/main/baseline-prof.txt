@@ -1,0 +1,52 @@
+# 课隙 · Baseline Profile
+#
+# 作用：安装后首次启动前，ART 会按这份清单把启动路径上的方法预编译成机器码，
+# 冷启动少走一遍解释执行。库自带的 profile 只覆盖 Compose 运行时，
+# 我们自己的类（Application / 容器 / 首屏 / 数据层）一直没被覆盖 —— 这里补上。
+#
+# 参考 android/performance-samples：先覆盖「启动到首帧」这条链，再补首屏滚动路径。
+# 只用类级规则（`Lcom/...;` 表示整个类的所有方法），比逐个方法写稳，不会因为改个
+# 方法签名就失效。
+
+# ---- 进程启动 ----
+Lcom/kexi/timetable/KexiApp;
+Lcom/kexi/timetable/di/AppContainer;
+Lcom/kexi/timetable/MainActivity;
+
+# ---- 首屏（今日页）----
+Lcom/kexi/timetable/ui/RootScreenKt;
+Lcom/kexi/timetable/ui/vm/MainViewModel;
+Lcom/kexi/timetable/ui/TodayScreenKt;
+Lcom/kexi/timetable/ui/components/HeadersKt;
+Lcom/kexi/timetable/ui/components/OverlaysKt;
+Lcom/kexi/timetable/ui/components/SettingsWidgetsKt;
+Lcom/kexi/timetable/ui/icons/KexiIcons;
+
+# ---- 主题与液态玻璃（首帧就要跑一遍着色器）----
+Lcom/kexi/timetable/ui/theme/ThemeKt;
+Lcom/kexi/timetable/ui/glass/LiquidGlassKt;
+Lcom/kexi/timetable/ui/glass/GlassShaders;
+Lcom/kexi/timetable/ui/glass/GlassMotionKt;
+Lcom/kexi/timetable/ui/glass/WallpaperKt;
+Lcom/kexi/timetable/ui/glass/GlassCapability;
+
+# ---- 数据层（首帧要读学期 + 课表 + 课程）----
+Lcom/kexi/timetable/data/repo/KexiRepository;
+Lcom/kexi/timetable/data/db/AppDatabase;
+Lcom/kexi/timetable/data/db/AppDatabase_Impl;
+Lcom/kexi/timetable/data/db/dao/SemesterDao_Impl;
+Lcom/kexi/timetable/data/db/dao/TimetableDao_Impl;
+Lcom/kexi/timetable/data/db/dao/CourseDao_Impl;
+Lcom/kexi/timetable/data/db/dao/SectionDao_Impl;
+Lcom/kexi/timetable/data/prefs/SettingsStore;
+
+# ---- 领域计算（首屏要算当前周、今天有哪些课）----
+Lcom/kexi/timetable/domain/time/WeekMask;
+Lcom/kexi/timetable/domain/time/WeekMath;
+Lcom/kexi/timetable/domain/schedule/ScheduleResolver;
+Lcom/kexi/timetable/domain/model/ModelsKt;
+
+# ---- 周视图（切过去就立刻要画网格 + 课程块）----
+Lcom/kexi/timetable/ui/schedule/ScheduleBlocksKt;
+Lcom/kexi/timetable/ui/schedule/CourseBlockKt;
+Lcom/kexi/timetable/ui/WeekScreenKt;

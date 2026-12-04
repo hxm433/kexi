@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  资源保留清单（Android Gradle Plugin 官方机制）。
+
+  ## 为什么需要这个文件
+
+  `isShrinkResources = true` 会把「代码里没有静态引用」的资源删掉。
+  OCR 的三个资源是通过 `context.assets.open("ocr/文件名")` **拼接字符串**
+  动态读取的，静态分析看不到引用 —— 于是 release 包里它们被删了。
+
+  这个缺陷极隐蔽：
+  - debug 包正常（不做资源裁剪）
+  - release 包表现为「截图识别完全无法使用」，且只报「图片里没识别出文字」
+  - 连中间层都不报错，因为 assets 读失败被 installFromAssets 吞成了「文件缺失」
+
+  实际观察到的是：det/rec 两个 .onnx 因为 noCompress 列表保住了，
+  但 ppocr_dict.txt 被删（日志 `dict=false 0`），于是加载直接失败。
+
+  ## tools:keep 的语法
+
+  逗号分隔的资源名，支持 `*` 通配。这里用 `ocr/*` 覆盖整个目录，
+  避免以后加语言字典时又踩一次。
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@assets/ocr/*" />

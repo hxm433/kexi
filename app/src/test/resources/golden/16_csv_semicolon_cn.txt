@@ -1,0 +1,5 @@
+# source=- drafts=4 green=4 yellow=0 red=0 warnings=0
+概率论与数理统计|孙浩|数学楼201|day=1|sec=3-4|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+大学体育|李强|体育馆|day=3|sec=7-8|weeks=2,4,6,8,10,12,14,16|GREEN|selected=false|issues=
+形势与政策|王强|文科楼101|day=5|sec=9-10|weeks=3,6,9|GREEN|selected=false|issues=
+就业指导|赵敏|文科楼203|day=5|sec=9-10|weeks=10,11,12,13,14,15,16|GREEN|selected=false|issues=

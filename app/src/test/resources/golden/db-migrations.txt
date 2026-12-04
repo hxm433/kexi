@@ -1,0 +1,11 @@
+1_2|CREATE TABLE IF NOT EXISTS `calendar_event` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `timetableId` INTEGER NOT NULL, `title` TEXT NOT NULL, `location` TEXT NOT NULL, `note` TEXT NOT NULL, `dateEpochDay` INTEGER NOT NULL, `startMinute` INTEGER NOT NULL, `endMinute` INTEGER NOT NULL, `allDay` INTEGER NOT NULL, `colorArgb` INTEGER NOT NULL, `done` INTEGER NOT NULL, `createdAt` INTEGER NOT NULL, FOREIGN KEY(`timetableId`) REFERENCES `timetable`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )
+1_2|CREATE INDEX IF NOT EXISTS `index_calendar_event_timetableId_dateEpochDay` ON `calendar_event` (`timetableId`, `dateEpochDay`)
+2_3|UPDATE `course` SET `teacher`='' WHERE `teacher`='null'
+2_3|UPDATE `course` SET `room`='' WHERE `room`='null'
+2_3|UPDATE `course` SET `note`='' WHERE `note`='null'
+2_3|UPDATE `course_time` SET `teacherOverride`=NULL WHERE `teacherOverride`='null'
+2_3|UPDATE `course_time` SET `roomOverride`=NULL WHERE `roomOverride`='null'
+2_3|UPDATE `section_scheme` SET `name`='默认' WHERE `name`='null'
+2_3|UPDATE `semester` SET `name`='未命名学期' WHERE `name`='null'
+2_3|UPDATE `timetable` SET `name`='我的课表' WHERE `name`='null'
+2_3|UPDATE `day_exception` SET `note`='' WHERE `note`='null'

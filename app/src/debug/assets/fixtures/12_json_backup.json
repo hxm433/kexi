@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "app": "kexi",
+  "courses": [
+    {"tableId": 1, "name": "高等数学", "teacher": "张伟", "room": "教三201", "category": 0, "credit": 5.0,
+     "times": [{"dayOfWeek": 1, "startSection": 1, "endSection": 2, "weeksMask": 65535},
+               {"dayOfWeek": 1, "startSection": 1, "endSection": 2, "weeksMask": 130944,
+                "roomOverride": "教三305", "teacherOverride": "李娜"}]},
+    {"tableId": 1, "name": "数据结构", "teacher": "陈立", "room": "信息楼401", "category": 0, "credit": 4.0,
+     "times": [{"dayOfWeek": 2, "startSection": 3, "endSection": 4, "weeksMask": 255}]}
+  ]
+}

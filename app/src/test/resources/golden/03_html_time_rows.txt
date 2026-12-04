@@ -1,0 +1,9 @@
+# source=- drafts=8 green=5 yellow=1 red=2 warnings=0
+线性代数|周敏|教二105|day=1|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|GREEN|selected=false|issues=
+体育|李强|体育馆|day=1|sec=9-11|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|GREEN|selected=false|issues=
+数据结构|陈立|信息楼401|day=2|sec=3-4|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|GREEN|selected=false|issues=
+通识讲座|报告厅||day=2|sec=5-5|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|YELLOW|selected=false|issues=无节次标记，按第 5-5 节推断，请在校对页确认
+大学英语|Sarah|外语楼B203|day=3|sec=7-9|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|RED|selected=false|issues=与「体育」时间冲突（同一时段两门课）
+体育|李强|体育馆|day=3|sec=9-11|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|RED|selected=false|issues=与「大学英语」时间冲突（同一时段两门课）
+线性代数|周敏|教二105|day=4|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|GREEN|selected=false|issues=
+数据结构|陈立|信息楼401|day=5|sec=3-4|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|GREEN|selected=false|issues=

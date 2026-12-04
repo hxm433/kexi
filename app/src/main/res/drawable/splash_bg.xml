@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    API 26–30 没有系统 splash API：用与壁纸同色系的渐变兜底启动底色，
+    避免启动瞬间闪一下系统默认灰。API 31+ 由 values-v31 的 windowSplashScreen* 接管。
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="#123B33"
+        android:startColor="#2A1F45" />
+</shape>

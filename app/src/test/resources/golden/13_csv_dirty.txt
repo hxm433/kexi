@@ -1,0 +1,6 @@
+# source=- drafts=4 green=3 yellow=1 red=0 warnings=1
+# warn 9|「全角数字」星期/开始节数无法解析，已跳过
+正常课程|老师甲|教三101|day=1|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+周次乱写|老师丁|教三104|day=4|sec=5-6|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|YELLOW|selected=false|issues=周次「随便」无法解析，已按全部周处理
+缺列课程|||day=5|sec=7-7|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|GREEN|selected=false|issues=
+倒序节次|老师戊|教三105|day=6|sec=8-8|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=

@@ -1,0 +1,16 @@
+# source=- drafts=15 green=15 yellow=0 red=0 warnings=0
+高等数学|张伟|教三201|day=1|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+线性代数|周敏|教二105|day=1|sec=5-6|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+程序设计实验|陈立|机房B12|day=1|sec=11-12|weeks=5,6,7,8,9,10,11,12,13,14|GREEN|selected=false|issues=
+数据结构|陈立|信息楼401|day=2|sec=3-4|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+大学英语|Sarah|外语楼B203|day=2|sec=7-8|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+大学物理|钱明|物理楼102|day=3|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+操作系统|何静|信息楼302|day=3|sec=9-10|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+数据结构|陈立|信息楼401|day=4|sec=3-4|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+大学英语|Sarah|外语楼B203|day=4|sec=7-8|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+程序设计实验|陈立|机房B12|day=4|sec=11-12|weeks=5,6,7,8,9,10,11,12,13,14|GREEN|selected=false|issues=
+概率论与数理统计|孙浩|数学楼201|day=5|sec=5-6|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+计算机网络|何静|信息楼305|day=5|sec=9-10|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+算法竞赛训练|陈立|机房A301|day=6|sec=3-4|weeks=3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=
+英语角|Sarah|外语楼大厅|day=7|sec=8-8|weeks=4,5,6,7,8,9,10,11,12|GREEN|selected=false|issues=
+自习||图书馆|day=7|sec=12-12|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16|GREEN|selected=false|issues=

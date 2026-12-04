@@ -1,0 +1,60 @@
+# ---------- 构建产物 ----------
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ---------- 本地配置 / 签名 ----------
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# ---------- IDE / 系统 ----------
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ---------- 交付物（不入库；APK 通过 GitHub Releases 分发） ----------
+releases/
+dist/
+
+# ---------- 录屏 / 演示素材（体积大，仅本地保留） ----------
+_diag/
+.demo-video/
+交付-更换背景演示/
+
+# ---------- 测试与诊断产物 ----------
+qc/shots/
+qc/big_jiaowu.html
+qc/*.png
+qc/*.jpg
+qc/ui*.xml
+qc/__pycache__/
+qc/results/*.log
+shots/
+testout/
+report/
+
+# ---------- 本机专用脚本（含本机路径/用户名，不入库） ----------
+scripts/local/
+
+# ---------- 工具本地状态 ----------
+.arts/
+.workbuddy-ai/
+.opencode/
+.security/
+.codeartsdoer/
+
+# ---------- 日志 / 崩溃 ----------
+*.log
+hs_err_pid*.log
+# 含个人信息的真实样本，仅本地保留
+qc/user_*.pdf
+app/src/debug/assets/fixtures/24_user_he.pdf

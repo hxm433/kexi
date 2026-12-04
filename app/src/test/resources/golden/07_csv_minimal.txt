@@ -1,0 +1,4 @@
+# source=- drafts=3 green=3 yellow=0 red=0 warnings=0
+线性代数|||day=1|sec=1-2|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|GREEN|selected=false|issues=
+概率论|||day=2|sec=5-6|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|GREEN|selected=false|issues=
+马克思主义基本原理|||day=4|sec=7-8|weeks=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|GREEN|selected=false|issues=
